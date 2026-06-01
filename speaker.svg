@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="speakerBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="30%" stop-color="#312e81" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="70%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <pattern id="grillPattern" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="rgba(0,0,0,0.3)" />
+    </pattern>
+    <filter id="speakerShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.2" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <g transform="translate(130, 60)" filter="url(#speakerShadow)">
+    <!-- Hanging Strap -->
+    <path d="M70,15 C60,-30 10,-20 15,20 C18,35 40,30 50,40" fill="none" stroke="#64748b" stroke-width="8" stroke-linecap="round" />
+    <circle cx="15" cy="20" r="4" fill="#cbd5e1" />
+    
+    <!-- Speaker Body -->
+    <rect x="0" y="40" width="140" height="240" rx="40" fill="url(#speakerBody)" />
+    <!-- Grill texture overlay -->
+    <rect x="10" y="60" width="120" height="200" rx="30" fill="url(#grillPattern)" />
+    
+    <!-- Top Metal Cap -->
+    <path d="M0,80 C0,45 140,45 140,80 Z" fill="url(#capGrad)" opacity="0.9" />
+    <!-- Bottom Metal Cap -->
+    <path d="M0,240 C0,275 140,275 140,240 Z" fill="url(#capGrad)" opacity="0.9" />
+    
+    <!-- Controls center strip -->
+    <rect x="52" y="90" width="36" height="140" rx="18" fill="rgba(15, 23, 42, 0.65)" />
+    
+    <!-- Power Button -->
+    <circle cx="70" cy="115" r="10" fill="#475569" />
+    <path d="M70,110 V115" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <path d="M66,112 A6,6 0 1,0 74,112" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    
+    <!-- Bluetooth Button -->
+    <circle cx="70" cy="150" r="10" fill="#475569" />
+    <path d="M67,144 L73,150 L70,153 L70,147 L73,150 L67,156" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    
+    <!-- Volume Plus -->
+    <path d="M65,185 H75 M70,180 V190" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Volume Minus -->
+    <path d="M65,215 H75" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

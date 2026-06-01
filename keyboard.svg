@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="kbBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="rgbGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="33%" stop-color="#3b82f6" />
+      <stop offset="66%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="kbShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.2" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <g transform="translate(40, 110)" filter="url(#kbShadow)">
+    <!-- Keyboard Base -->
+    <rect x="0" y="0" width="320" height="180" rx="16" fill="url(#kbBody)" stroke="#475569" stroke-width="4" />
+    
+    <!-- RGB Strip Bottom -->
+    <rect x="15" y="165" width="290" height="4" rx="2" fill="url(#rgbGlow)" opacity="0.8" />
+    
+    <!-- Key Matrix Layout (simplified 60% mechanical) -->
+    <!-- Row 1 -->
+    <g transform="translate(15, 15)">
+      <rect x="0" y="0" width="16" height="16" rx="3" fill="#ef4444" />
+      <rect x="22" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="44" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="66" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="88" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="110" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="132" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="154" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="176" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="198" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="220" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="242" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="264" y="0" width="26" height="16" rx="3" fill="#64748b" />
+    </g>
+    
+    <!-- Row 2 -->
+    <g transform="translate(15, 37)">
+      <rect x="0" y="0" width="22" height="16" rx="3" fill="#64748b" />
+      <rect x="28" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="50" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="72" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="94" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="116" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="138" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="160" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="182" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="204" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="226" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="248" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="270" y="0" width="20" height="16" rx="3" fill="#64748b" />
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(15, 59)">
+      <rect x="0" y="0" width="26" height="16" rx="3" fill="#64748b" />
+      <rect x="32" y="0" width="16" height="16" rx="3" fill="#3b82f6" /> <!-- W -->
+      <rect x="54" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="76" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="98" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="120" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="142" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="164" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="186" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="208" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="230" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="252" y="0" width="38" height="16" rx="3" fill="#ef4444" /> <!-- Enter -->
+    </g>
+
+    <!-- Row 4 -->
+    <g transform="translate(15, 81)">
+      <rect x="0" y="0" width="32" height="16" rx="3" fill="#64748b" />
+      <rect x="38" y="0" width="16" height="16" rx="3" fill="#3b82f6" /> <!-- A -->
+      <rect x="60" y="0" width="16" height="16" rx="3" fill="#3b82f6" /> <!-- S -->
+      <rect x="82" y="0" width="16" height="16" rx="3" fill="#3b82f6" /> <!-- D -->
+      <rect x="104" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="126" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="148" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="170" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="192" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="214" y="0" width="16" height="16" rx="3" fill="#475569" />
+      <rect x="236" y="0" width="54" height="16" rx="3" fill="#64748b" />
+    </g>
+
+    <!-- Row 5 (Spacebar Row) -->
+    <g transform="translate(15, 103)">
+      <rect x="0" y="0" width="22" height="16" rx="3" fill="#64748b" />
+      <rect x="28" y="0" width="16" height="16" rx="3" fill="#64748b" />
+      <rect x="50" y="0" width="20" height="16" rx="3" fill="#64748b" />
+      <rect x="76" y="0" width="118" height="16" rx="3" fill="#3b82f6" /> <!-- Spacebar -->
+      <rect x="200" y="0" width="20" height="16" rx="3" fill="#64748b" />
+      <rect x="226" y="0" width="16" height="16" rx="3" fill="#64748b" />
+      <rect x="248" y="0" width="16" height="16" rx="3" fill="#64748b" />
+      <rect x="270" y="0" width="20" height="16" rx="3" fill="#64748b" />
+    </g>
+  </g>
+</svg>

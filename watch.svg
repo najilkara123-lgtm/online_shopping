@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="strapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="caseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="dialGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <filter id="watchShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <g transform="translate(100, 40)" filter="url(#watchShadow)">
+    <!-- Watch Straps -->
+    <!-- Top Strap -->
+    <path d="M70,80 L130,80 L120,0 L80,0 Z" fill="url(#strapGrad)" />
+    <!-- Bottom Strap -->
+    <path d="M70,240 L130,240 L124,320 L76,320 Z" fill="url(#strapGrad)" />
+    
+    <!-- Watch Case -->
+    <rect x="50" y="70" width="100" height="180" rx="30" fill="url(#caseGrad)" />
+    <!-- Inner Metallic Bezel -->
+    <rect x="56" y="76" width="88" height="168" rx="24" fill="#64748b" />
+    <!-- Watch Screen -->
+    <rect x="60" y="80" width="80" height="160" rx="20" fill="url(#screenGrad)" />
+    
+    <!-- Crown Button -->
+    <rect x="150" y="145" width="6" height="30" rx="2" fill="#94a3b8" />
+    
+    <!-- UI Screen elements -->
+    <!-- Activity Ring -->
+    <circle cx="100" cy="140" r="35" fill="none" stroke="#1e293b" stroke-width="8" />
+    <path d="M100,105 A35,35 0 1,1 70,155" fill="none" stroke="url(#dialGlow)" stroke-width="8" stroke-linecap="round" />
+    
+    <!-- Text Elements -->
+    <text x="100" y="145" font-family="'Outfit', sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">
+      10k
+    </text>
+    <text x="100" y="158" font-family="'Outfit', sans-serif" font-size="8" font-weight="400" fill="#94a3b8" text-anchor="middle">
+      steps
+    </text>
+    <text x="100" y="210" font-family="'Outfit', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">
+      09:41
+    </text>
+    <text x="100" y="224" font-family="'Outfit', sans-serif" font-size="9" font-weight="600" fill="#10b981" text-anchor="middle">
+      MON 01
+    </text>
+    
+    <!-- Heart Rate Icon -->
+    <path d="M100,103 C99,101 96,101 95,103 C94,105 100,109 100,109 C100,109 106,105 105,103 C104,101 101,101 100,103 Z" fill="#ef4444" />
+  </g>
+</svg>

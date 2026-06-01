@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="soleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="orangeAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <filter id="sneakerShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <g transform="translate(60, 110)" filter="url(#sneakerShadow)">
+    <!-- Shoe Upper Body Shape -->
+    <path d="M40,110 L80,50 C95,35 125,25 150,50 L200,80 L250,110 L280,135 L260,165 L40,165 Z" fill="url(#bodyGrad)" />
+    
+    <!-- Ankle Padding / Opening -->
+    <path d="M70,70 Q90,55 110,65 L105,75 Q90,65 75,80 Z" fill="#f8fafc" />
+    
+    <!-- Suede Heel Counter overlay -->
+    <path d="M40,110 C35,125 35,145 42,165 L90,165 C80,140 70,120 40,110 Z" fill="#0284c7" />
+    
+    <!-- White Stripe Detail -->
+    <path d="M110,65 Q150,90 200,165 L225,165 Q165,85 125,60 Z" fill="#ffffff" opacity="0.9" />
+    
+    <!-- Orange accent panel -->
+    <path d="M160,85 Q190,105 230,165 L245,165 Q205,100 175,80 Z" fill="url(#orangeAccent)" />
+    
+    <!-- Laces area & laces -->
+    <path d="M125,50 L165,75" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" />
+    <path d="M135,42 L175,67" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" />
+    <path d="M145,34 L185,59" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Shoe Tongue -->
+    <path d="M110,40 L135,25 L145,35 L120,50 Z" fill="#0f172a" />
+    
+    <!-- Toe Overlay cap -->
+    <path d="M250,110 L280,135 L260,165 L230,165 Z" fill="#0284c7" />
+    
+    <!-- Rubber Sole -->
+    <!-- Cushioned Midsole (White/Grey) -->
+    <path d="M35,165 H265 C270,165 275,170 270,185 L255,190 H30 C25,185 30,165 35,165 Z" fill="url(#soleGrad)" />
+    <!-- Air Bubble chamber cutout -->
+    <rect x="65" y="170" width="35" height="12" rx="6" fill="#0f172a" />
+    <rect x="70" y="173" width="25" height="6" rx="3" fill="#fb923c" />
+    
+    <!-- Bottom Tread (Black/Gum) -->
+    <path d="M30,190 H255 L250,195 H35 Z" fill="#0f172a" />
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="30%" stop-color="#0f766e" />
+      <stop offset="50%" stop-color="#14b8a6" />
+      <stop offset="70%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+    <linearGradient id="capMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="50%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="50%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <filter id="bottleShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#0f172a" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <g transform="translate(130, 40)" filter="url(#bottleShadow)">
+    <!-- Loop Strap -->
+    <path d="M70,30 C50,0 20,5 25,25 C30,45 60,40 70,55" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round" />
+    
+    <!-- Wooden Cap Inlay -->
+    <rect x="52" y="25" width="36" height="15" rx="3" fill="url(#woodGrad)" />
+    
+    <!-- Metal Cap Base -->
+    <rect x="48" y="40" width="44" height="20" rx="4" fill="url(#capMetal)" />
+    <line x1="48" y1="50" x2="92" y2="50" stroke="#475569" stroke-width="1" />
+    
+    <!-- Bottle Neck -->
+    <path d="M52,60 H88 L84,95 H56 Z" fill="url(#capMetal)" />
+    
+    <!-- Main Bottle Body -->
+    <path d="M56,95 C56,95 30,105 30,135 L30,290 C30,305 45,315 70,315 C95,315 110,305 110,290 L110,135 C110,105 84,95 84,95 Z" fill="url(#metalGrad)" />
+    
+    <!-- Laser Engraved Logo (minimal design icon) -->
+    <circle cx="70" cy="180" r="18" fill="none" stroke="#2dd4bf" stroke-width="2" opacity="0.6" />
+    <path d="M70,170 V190 M60,180 H80" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+    <text x="70" y="215" font-family="'Outfit', sans-serif" font-size="9" font-weight="700" fill="#2dd4bf" text-anchor="middle" letter-spacing="2" opacity="0.6">
+      HYDRA
+    </text>
+    
+    <!-- Specular Highlight Reflections -->
+    <path d="M38,135 V280" stroke="rgba(255, 255, 255, 0.2)" stroke-width="6" stroke-linecap="round" />
+    <path d="M102,135 V280" stroke="rgba(0, 0, 0, 0.15)" stroke-width="4" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="denimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="50%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="cuffGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <filter id="jacketShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <g transform="translate(90, 60)" filter="url(#jacketShadow)">
+    <!-- Collar Left -->
+    <path d="M50,40 L30,65 L55,75 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1" />
+    <!-- Collar Right -->
+    <path d="M170,40 L190,65 L165,75 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1" />
+    <!-- Neck area back -->
+    <path d="M50,40 Q110,50 170,40 L165,45 Q110,55 55,45 Z" fill="#0f172a" />
+
+    <!-- Sleeves -->
+    <!-- Left Sleeve -->
+    <path d="M40,55 L-20,180 L15,190 L55,100 Z" fill="url(#denimGrad)" />
+    <rect x="-24" y="175" width="42" height="15" rx="3" fill="url(#cuffGrad)" transform="rotate(-10 -24 175)" stroke="#f59e0b" stroke-width="1" />
+    <!-- Right Sleeve -->
+    <path d="M180,55 L240,180 L205,190 L165,100 Z" fill="url(#denimGrad)" />
+    <rect x="202" y="175" width="42" height="15" rx="3" fill="url(#cuffGrad)" transform="rotate(10 202 175)" stroke="#f59e0b" stroke-width="1" />
+
+    <!-- Jacket Body -->
+    <path d="M40,55 L35,230 L185,230 L180,55 Z" fill="url(#denimGrad)" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3 3" />
+    
+    <!-- Vertical Center Seam / Button line -->
+    <path d="M110,65 V230" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 2" />
+    
+    <!-- Chest Pockets -->
+    <!-- Left Pocket -->
+    <path d="M50,85 H85 V125 L67,135 L50,125 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1" />
+    <path d="M50,85 L67,95 L85,85" fill="none" stroke="#f59e0b" stroke-width="1" />
+    <!-- Right Pocket -->
+    <path d="M135,85 H170 V125 L153,135 L135,125 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1" />
+    <path d="M135,85 L153,95 L170,85" fill="none" stroke="#f59e0b" stroke-width="1" />
+    
+    <!-- Copper Buttons -->
+    <circle cx="110" cy="80" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+    <circle cx="110" cy="115" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+    <circle cx="110" cy="150" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+    <circle cx="110" cy="185" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+    <circle cx="110" cy="215" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+    
+    <!-- Bottom Waist Band -->
+    <rect x="33" y="230" width="154" height="16" rx="2" fill="#1e293b" stroke="#f59e0b" stroke-width="1" />
+  </g>
+</svg>

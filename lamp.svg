@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lampBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="lightBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(253, 224, 71, 0.5)" />
+      <stop offset="100%" stop-color="rgba(253, 224, 71, 0.0)" />
+    </linearGradient>
+    <linearGradient id="baseWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="50%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <filter id="lampShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f1f5f9" rx="20" />
+  
+  <!-- Cone of Light (rendered behind base but in front of bg) -->
+  <polygon points="170,110 90,320 250,320" fill="url(#lightBeam)" />
+  
+  <g transform="translate(110, 50)" filter="url(#lampShadow)">
+    <!-- Base Plate (Wood) -->
+    <ellipse cx="60" cy="290" rx="45" ry="10" fill="url(#baseWood)" stroke="#78350f" stroke-width="1" />
+    <!-- Base Metallic Rim -->
+    <ellipse cx="60" cy="285" rx="45" ry="10" fill="url(#lampBody)" />
+    
+    <!-- Power Button on Base -->
+    <ellipse cx="45" cy="284" rx="4" ry="2" fill="#ef4444" />
+    
+    <!-- Lamp Stem (Arching curve) -->
+    <path d="M60,280 C60,200 120,120 120,110" fill="none" stroke="url(#lampBody)" stroke-width="10" stroke-linecap="round" />
+    <!-- Metallic accents/joints -->
+    <circle cx="60" cy="275" r="8" fill="#64748b" />
+    
+    <!-- Joint hinge -->
+    <circle cx="120" cy="110" r="6" fill="#cbd5e1" />
+    
+    <!-- Lamp Shade / Head -->
+    <path d="M90,110 L150,110 L160,135 L80,135 Z" fill="url(#lampBody)" />
+    <ellipse cx="120" cy="135" rx="40" ry="10" fill="#fef08a" stroke="#ca8a04" stroke-width="2" />
+  </g>
+</svg>
